@@ -1,0 +1,15 @@
+# Python bytecode/caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Databases (Local test & runtime state)
+payments.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Runtime Log files
+app.log
+*.log
